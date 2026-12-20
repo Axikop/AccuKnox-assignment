@@ -29,3 +29,20 @@ python scores.py
 - When the API request is failed to occur, an error message is presented on the screen instead of shutting down the program.
 
 
+## 3. CSV Data Import to a Database
+```
+cd 3-csv-import 
+python import_users.py
+```
+
+### Assumptions
+- I utilized the CSV file as the input file. It is named 'users.csv' and had two column names, “name” and “email”.
+- Each valid row of this file had two entries: name and email respectively. Extra spaces from names and emails were removed by using .strip().
+- I used SQLite UNIQUE constraint so that the duplicate emails would be ignored by using “INSERT OR IGNORE”.
+- All valid user records were saved into a users database called “users.db”. If the CSV is not found, the proper error would show up.
+
+
+
+
+
+
