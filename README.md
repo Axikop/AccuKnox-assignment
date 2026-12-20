@@ -1,5 +1,9 @@
 # AccuKnox Assignment
 
+# The answers for Assignment 2 are inside Aditya_Kumar_Singh_Subjective_Questions.pdf.
+
+
+
 ## Setup
 ```
 pip install -r requirements.txt
